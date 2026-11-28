@@ -1,0 +1,21 @@
+.playground {
+  display: grid;
+  grid-template:
+    "boxA boxA boxB" 100px
+    "boxC boxD boxE" 100px
+    "boxF boxF boxF" 80px
+    / 100px 100px 100px;
+  gap: 10px;
+}
+.a,.b,.c,.d,.e,.f{
+    width: 50px;
+    border: solid 1.5px green;
+}
+
+/* Connect your classes to the names above */
+.a { grid-area: boxA; } /* Spans 2 columns on top */
+.b { grid-area: boxB; }
+.c { grid-area: boxC; }
+.d { grid-area: boxD; }
+.e { grid-area: boxE; }
+.f { grid-area: boxF; }

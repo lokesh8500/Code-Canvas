@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 2</title>
+</head>
+<style>
+    .main{
+        border: 2px solid black;
+        height:fit-content;
+        padding-bottom: 20px;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+    .card {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        border: 2px solid black;
+        border-radius: 20px;
+        max-width: 1255px;
+        margin: 20px auto;
+        padding: 20px;
+    }
+    .card-top {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    .label{
+        font-size: 30px;
+        font-weight: bold;
+        background-color: rgb(236, 88, 236);
+        padding: 8px 20px;
+        border-radius: 20px;
+    }
+    .slist {
+        font-size: 20px;
+        background-color: rgb(236, 88, 236);
+        border-radius: 20px;
+        width: 150px;
+        height: 40px;
+        display: inline-flex; /* Changed from flex to inline-flex */
+        justify-content: center;
+        align-items: center;
+    }
+    .dec {
+        font-size: 20px;
+        font-weight: bold;
+        text-transform: capitalize;
+    }
+    .list {
+        border-radius: 10px;
+        max-width: 1255px;
+        font-size: 20px;
+        display: flex;
+    }
+    .desc {
+        display:inline;
+        font-size: 20px;
+        font-weight: bold;
+        text-transform: capitalize;
+        margin-left: 10px;
+    }
+    li {
+        width: 1500px;
+        display: flex;
+        margin-bottom: 10px;
+        align-items: center;
+        display: list-item;
+    }
+    .box{
+        border: 2px solid black;
+        border-radius: 20px;
+        margin-bottom: 10px;
+        padding: 10px;
+    }
+    dt{
+        background-color: aqua;
+        padding: 5px;
+        width: 100px;
+        border-radius: 20px;
+        text-align: center;
+    }
+    h3{
+        background-color: aqua;
+        padding: 5px;
+        width: 100px;
+        border-radius: 20px;
+        text-align: center;
+    }
+</style>
+<body>
+    <h3>Question 1 :</h3>
+    <div style="display:flex;">
+        <div style="background-color: red; border: 2px solid black; height: 80px; width: 25%;  border-radius: 20px;">
+            <marquee behavior="slide" direction="left" scrollamount="8" style="color: white"><h1>BREAKING NEWS</h1></marquee>
+        </div >
+        
+        <div style="border:2px solid black; height: 80px; width: 75%;  border-radius: 20px; margin-left: 7px; background-color: blue;">
+            <marquee behavior="scroll" direction="left" scrollamount="10"><h1 style="color:white; background-color: blue;">Update: Wi-Fi router confirms it only disconnects during important assignments.</h1></marquee>
+        </div>
+    </div>
+    <br>
+    <marquee behavior="slide" direction="left" scrollamount="8" style="color: white; background-color: red; width: 30%;">BREAKING NEWS</marquee><marquee behavior="scroll" direction="left" scrollamount="10" style="color: white; background-color: blue; width: 70%;">Update: Wi-Fi router confirms it only disconnects during important assignments.</marquee>
+    <h3>Question 2 :</h3>
+    <ul type="circle">
+        <li>1.3.sample.mp4</li>
+        <li></li>
+        <li>media</li>
+        <ul type="square">
+            <li>2.2.sample.mp4</li>
+            <li></li>
+            <li>media/folder parent</li>
+            <ul type="square">
+                <li>3.3.sample.mp4</li>
+                <li></li>
+                <li>media/folder parent/folder child1</li>
+                <ul type="square">
+                    <li>4.2.sample.mp4</li>
+                    <li>4.3.sample.mp4</li>
+                    <li>4.1.sample.mp4</li>
+                </ul>
+                <li>folder child2</li>
+                <li>3.1.sample.mp4</li>
+                <li>3.2.sample.mp4</li>
+            </ul>
+            <li>folder child1</li>
+            <li>2.3.sample.mp4</li>
+            <li>2.1.sample.mp4</li>
+        </ul>
+        <li>folder parent</li>
+        <li>1.1.sample.mp4</li>
+        <li>1.2.sample.mp4</li>
+    </ul>
+    <h3>Question 3 :</h3>
+    <br><br><br><br><br>
+    
+    <div class="box">
+        <dl>
+            <dt>
+                HTML
+            </dt>
+            <dd>
+                Hyper Text Markup Language
+            </dd>
+        </dl>
+        <ul>
+            <li>
+                <dl>
+                    <dt>Elements</dt><dd>: Building blocks of the web.</dd>
+                </dl>
+            </li>
+            <li>
+                <dl>
+                    <dt>Attributes</dt><dd>: Provide extra information about HTML elements.</dd>
+                </dl>
+            </li>
+        </ul>
+    </div>
+    <div class="box">
+        <dl>
+            <dt>
+                css
+            </dt>
+            <dd>
+                Cascading Style Sheets are used to style the html elements.
+            </dd>
+        </dl>
+        <ul>
+            <li>
+                <dl>
+                    <dt>Selectors</dt><dd>: selectors target the elements you want to style.</dd>
+                </dl>
+            </li>
+            <li>
+                <dl>
+                    <dt>Properties</dt><dd>: Define the visual appearance of the selected elements.</dd>
+                </dl>
+            </li>
+            <li>
+                <dl>
+                    <dt>Box Model</dt><dd>: Defines the layout and dimensions of elements.</dd>
+                </dl>
+            </li>
+        </ul>
+    </div>
+    <div class="box">
+        <dl>
+            <dt>
+                JavaScript
+            </dt>
+            <dd>
+                java script is a Programming Language used to add interactivity to web pages.
+            </dd>
+        </dl>
+    <ul>
+        <li>
+            <dl>
+                <dt>Variables</dt><dd>: Used to store data values.</dd>
+            </dl>
+        </li>
+        <li>
+            <dl>
+                <dt>Functions</dt><dd>: Reusable blocks of code that perform specific tasks.</dd>
+            </dl>
+        </li>
+        <li>
+            <dl>
+                <dt>Objects</dt><dd>: Collections of properties and methods.</dd>
+            </dl>
+        </li>
+    </ul>
+    </div>
+    <div class="box">
+        <dl>
+            <dt>
+                React
+            </dt>
+            <dd>
+                react is a popular javascript library for building user interfaces.
+            </dd>
+        </dl>
+    <ul>
+        <li>
+            <dl>
+                <dt>Components</dt><dd>: Reusable building blocks for creating user interfaces.</dd>
+            </dl>
+        </li>
+        <li>
+            <dl>
+                <dt>JSX</dt><dd>: A syntax extension for JavaScript that allows you to write HTML-like code within JavaScript.</dd>
+            </dl>
+        </li>
+        <li>
+            <dl>
+                <dt>State</dt><dd>: Manages the dynamic data within components.</dd>
+            </dl>
+        </li>
+    </ul>
+    </div>
+    <div class="box">
+        <dl>
+            <dt>
+                Node.js
+            </dt>
+            <dd>
+                Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine.
+            </dd>
+        </dl>
+        <ul>
+            <li>
+                <dl>
+                    <dt>Modules</dt><dd>: user built in or custom modules.</dd>
+                </dl>
+            </li>
+            <li>
+                <dl>
+                    <dt>NPM</dt><dd>: Node Package Manager for managing dependencies.</dd>
+                </dl>
+            </li>
+            <li>
+                <dl>
+                    <dt>Server</dt><dd>: BUild backend applications using Javascript</dd>
+                </dl>
+            </li>
+        </ul>
+    </div>
+
+    <br><br><br>
+    <div style="background-color: rgb(21, 21, 56); color: white; height: 40px; border-top-left-radius: 15px; border-top-right-radius: 15px;">
+        <h1><center>Web Technologies</center></h1>
+    </div>
+    <div class="main">
+        <div style="display: flex; justify-content: center;
+        justify-self: center; background-color: rgb(104, 204, 204); height:55px;border-radius: 20px; width: 1300px; margin-top: 10px; align-items: center;">
+        <h1>Web technologies are the building blocks of the web. Here are some people technologies:</h1>
+        </div>
+        <div class="card">
+            <div class="card-top">
+                <div class="label" style="background-color:  rgb(204, 182, 122);">HTML</div>
+                <div class="dec">Hyper Text Markup Language</div>
+            </div>
+            <div class="list">
+                <ul type="disc">
+                    <li><span class="slist" style="background-color: rgb(204, 182, 122);">Elements</span> <span class="desc">: Building blocks of the web.</span></li>
+                    <li><span class="slist" style="background-color:  rgb(204, 182, 122);">Attributes</span><span class="desc">: Provide extra information about HTML elements.</span> </li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-top">
+                <div class="label" style="background-color: rgb(204, 104, 196);">css</div>
+                <div class="dec">Cascading Style Sheets are used to style the html elements.</div>
+            </div>
+            <div class="list">
+                <ul type="disc">
+                    <li><span class="slist" style="background-color: rgb(204, 104, 196);">Selectors</span> <span class="desc">: selectors target the elements you want to style.</span></li>
+                    <li><span class="slist" style="background-color: rgb(204, 104, 196);">Properties</span><span class="desc">: Define the visual appearance of selected elements.</span> </li>
+                    <li><span class="slist" style="background-color: rgb(204, 104, 196);">Box Model</span><span class="desc">: Defines the layout and dimensions of elements.</span> </li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-top">
+                <div class="label" style="background-color: rgb(104, 204, 129);">JavaScript</div>
+                <div class="dec">java script is a Programming Language used to add interactivity to web pages.</div>
+            </div>
+            <div class="list">
+                <ul type="disc">
+                    <li><span class="slist" style="background-color: rgb(104, 204, 129);">Variables</span> <span class="desc">: Containers for storing data values.</span></li>
+                    <li><span class="slist" style="background-color: rgb(104, 204, 129);">Functions</span><span class="desc">: Reusable blocks of code that perform specific tasks.</span> </li>
+                    <li><span class="slist" style="background-color: rgb(104, 204, 129);">Objects</span><span class="desc">: Collections of properties and methods.</span> </li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-top">
+                <div class="label" style="background-color: rgb(204, 127, 104);">React</div>
+                <div class="dec">react is a popular javascript library for building user interfaces.</div>
+            </div>
+            <div class="list">
+                <ul type="disc">
+                    <li><span class="slist" style="background-color: rgb(204, 127, 104);">Components</span> <span class="desc">: Reusable pieces of code that return JSX.</span></li>
+                    <li><span class="slist" style="background-color: rgb(204, 127, 104);">JSX</span><span class="desc">: A syntax extension for JavaScript that looks similar to XML.</span> </li>
+                    <li><span class="slist" style="background-color: rgb(204, 127, 104);">events</span><span class="desc">: Handle user interactions and trigger function calls.</span> </li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-top">
+                <div class="label" style="background-color: rgb(159, 104, 204);">Node.js</div>
+                <div class="dec">Node.js is a JavaScript runtime environment.</div>
+            </div>
+            <div class="list">
+                <ul type="disc">
+                    <li><span class="slist" style="background-color: rgb(159, 104, 204)">Modules</span> <span class="desc">: user built in or custom modules.</span></li>
+                    <li><span class="slist" style="background-color: rgb(159, 104, 204);">NPM</span><span class="desc">: Manages project dependencies.</span> </li>
+                    <li><span class="slist" style="background-color: rgb(159, 104, 204);">Server</span><span class="desc">: BUild backend applications using Javascript.</span> </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
