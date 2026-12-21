@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: Arial, sans-serif;
+        }
+        .room{
+            background-color: white;
+            border: 2px solid gray;
+        }
+        .room p{
+            color: green;
+        }
+        .room > p{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <div class="hotel">
+        <h1>Royal Palace Hotel</h1>
+        <div class="room">
+            <h2>Deluxe Room</h2>
+            <p>Price: ₹3,000 per night</p>
+            <p>Includes breakfast.</p>
+        </div>
+        <div class="room">
+            <h2>Luxury Suite</h2>
+            <p>Price: ₹5,000 per night</p>
+            <div>
+                <p>Swimming pool access included.</p>
+            </div>
+            <p>Free airport pickup.</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+.employee{
+    background-color: lightblue;
+}
+.employee>p{
+    color: red;
+}
+.employee p{
+    background-color: yellow;
+}

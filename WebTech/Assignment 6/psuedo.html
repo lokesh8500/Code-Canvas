@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1::first-letter{
+            color: red;
+        }
+        p::first-line{
+            color: darkblue;
+        }
+        h2::after{
+            content: " after h1";
+            color: red;
+        }
+        h3::before{
+            content:"🐱‍🏍🐱‍👤";
+        }
+        div::selection{
+            color: red;
+        }
+        ol>li::marker{
+            content:"💋";
+        }
+        input::placeholder{
+            color: red;
+            font-weight: 200;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>welcome</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Natus ex dignissimos delectus dolorem soluta et odio voluptas alias. Quibusdam doloribus illum amet, modi magnam nesciunt dolores inventore tempora sequi adipisci?</p>
+        <ol>
+            <li>first letter</li>
+            <li>first line</li>
+            <li>after</li>
+            <li>before</li>
+            <li>section</li>
+            <li>marker</li>
+            <li>placeholder</li>
+        </ol>
+        <h2>bye</h2>
+        <h3>sayo nara!!!</h3>
+    </div>
+    <form action="">
+        <input type="text" placeholder="Enter Stuff">
+    </form>
+</body>
+</html>

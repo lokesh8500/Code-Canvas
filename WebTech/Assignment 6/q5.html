@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Daily News</title>
+    <style>
+        * {
+            margin: 5px;
+            padding: 5px;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: lightgray;
+        }
+
+        h1, h2, h3 {
+            color: darkblue;
+        }
+
+        #newspaper-header {
+            background-color: yellow;
+            text-align: center;
+            border: 3px solid black;
+        }
+
+        nav {
+            background-color: black;
+            text-align: center;
+        }
+
+        nav > a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav > a:hover {
+            color: yellow;
+            text-decoration: underline;
+        }
+
+        .news-article {
+            background-color: white;
+            border: 2px solid black;
+            margin-bottom: 15px;
+        }
+
+        .news-article h2::after {
+            content: " - NEW";
+            color: red;
+            font-size: 14px;
+        }
+
+        .news-article h2 + p {
+            color: gray;
+            font-size: 13px;
+            font-style: italic;
+        }
+
+        .news-article img {
+            width: 300px;
+            height: 200px;
+            border: 2px solid gray;
+        }
+
+        .news-article p::first-letter {
+            font-size: 28px;
+            font-weight: bold;
+            color: red;
+        }
+
+        aside {
+            background-color: lightyellow;
+            border: 2px dashed red;
+            margin-top: 15px;
+        }
+
+        .breaking h3::before {
+            content: ">>> ";
+            color: red;
+        }
+
+        .breaking h3 ~ p {
+            color: darkred;
+            background-color: white;
+            border: 1px solid black;
+        }
+
+        .ads {
+            background-color: lightblue;
+            border: 2px solid blue;
+            text-align: center;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .content{
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="newspaper-header">
+        <h1>The Daily News</h1>
+        <p>Latest News Updates</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#national">National</a>
+        <a href="#international">International</a>
+        <a href="#sports">Sports</a>
+        <a href="#technology">Technology</a>
+    </nav>
+    <div class="content">
+        <main>
+            <article class="news-article">
+                <h2>New Solar Energy Project Launched</h2>
+                <p>Date: December 15, 2026</p>
+                <img src="solar.jpg" alt="Solar Panels">
+                <p>Scientists have built a new solar battery that stores power for many months. This will help reduce electricity bills for normal people.</p>
+            </article>
+
+            <article class="news-article">
+                <h2>High Speed Train Work Completed</h2>
+                <p>Date: December 14, 2026</p>
+                <img src="train.jpg" alt="Fast Train">
+                <p>Workers finished building the new train track between two big cities. Travel time will now be much faster for daily passengers.</p>
+            </article>
+
+            <article class="news-article">
+                <h2>Local Team Wins Cricket Match</h2>
+                <p>Date: December 13, 2026</p>
+                <img src="cricket.jpg" alt="Cricket Stadium">
+                <p>The home team won the final match in the last over. Many fans celebrated the big win outside the stadium.</p>
+            </article>
+        </main>
+
+        <aside>
+            <section class="breaking">
+                <h3>Breaking News</h3>
+                <p>Heavy rain expected in the city tomorrow morning.</p>
+                <p>New smartphone launched with 5 day battery life.</p>
+                <p>Stock market goes up by 500 points today.</p>
+            </section>
+
+            <section class="ads">
+                <h3>Advertisements</h3>
+                <p>Buy 1 Get 1 Free on all Pizza orders today!</p>
+                <p>Join Computer Coaching Classes - 50% Discount.</p>
+            </section>
+        </aside>
+    </div>
+    <footer>
+        <p>&copy; 2026 The Daily News. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+body{
+    background-color: lightgrey;
+}
+div h2{
+    color: blue;
+}
+#student > p{
+    color: green;
+}

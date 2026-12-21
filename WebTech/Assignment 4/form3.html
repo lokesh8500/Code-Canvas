@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employment Details</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td {
+            border: 1px solid gray;
+            padding: 3px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        input[type="number"],
+        select {
+            width: 160px;
+            box-sizing: border-box;
+        }
+
+        .heading {
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .required {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+<form>
+<table border="1">
+
+    <tr>
+        <td colspan="4" class="heading">1. Key Employment Details</td>
+    </tr>
+
+    <tr>
+        <td>1.1 <span class="required"><sup>*</sup></span> Surname:</td>
+        <td><input type="text"></td>
+        <td>1.2 <span class="required"><sup>*</sup></span> Name:</td>
+        <td><input type="text"></td>
+    </tr>
+
+    <tr>
+        <td>1.3 <span class="required"><sup>*</sup></span> Gender:</td>
+        <td>
+            <input type="radio" name="gender">male
+            <input type="radio" name="gender">female
+        </td>
+        <td>1.4 Father/Husband Name:</td>
+        <td>
+            <input type="radio" name="relation">father
+            <input type="radio" name="relation">husband
+            <br>
+            <input type="text">
+        </td>
+    </tr>
+
+    <tr>
+        <td>1.5 <span class="required"><sup>*</sup></span> Date Of Birth:</td>
+        <td><input type="date"> <span class="required">(dd-mm-yy)</span></td>
+        <td>1.6 <span class="required"><sup>*</sup></span> Designation/Post</td>
+        <td><input type="text"></td>
+    </tr>
+
+    <tr>
+        <td>1.7 <span class="required"><sup>*</sup></span> Marital Status:</td>
+        <td>
+            <select>
+                <option>--select--</option>
+                <option>Married</option>
+                <option>Unmarried</option>
+            </select>
+        </td>
+        <td>1.8 <span class="required"><sup>*</sup></span> Office in Which Employee is working</td>
+        <td>
+            <select>
+                <option>--select--</option>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td>1.9 Aadhar Number</td>
+        <td><input type="text"></td>
+        <td>1.10 EPF Number:</td>
+        <td><input type="text"></td>
+    </tr>
+
+    <tr>
+        <td>1.11 <span class="required"><sup>*</sup></span> Remuneration Per Month:</td>
+        <td><input type="text"></td>
+        <td>1.12 <span class="required"><sup>*</sup></span> Commission Payable to the Agency for the Post:</td>
+        <td>
+            <input type="radio" name="commission">Amount
+            <input type="radio" name="commission">Percentage(%)
+            <br>
+            <input type="text">
+        </td>
+    </tr>
+
+    <tr>
+        <td>1.13 <span class="required"><sup>*</sup></span> Head of Account:</td>
+        <td>
+            <select>
+                <option>--select--</option>
+            </select>
+        </td>
+        <td>1.14 Personal Mobile No:</td>
+        <td><input type="text"></td>
+    </tr>
+
+    <tr>
+        <td>1.15 Personal E-mail:</td>
+        <td><input type="email"></td>
+        <td>1.16 <span class="required"><sup>*</sup></span> Community:</td>
+        <td>
+            <select>
+                <option>--select--</option>
+            </select>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="4" class="heading">2. Agency Details</td>
+    </tr>
+
+    <tr>
+        <td>2.1 <span class="required"><sup>*</sup></span> Contact Start Date:</td>
+        <td><input type="date"> <span class="required">(dd-mm-yy)</span></td>
+        <td>2.2 <span class="required"><sup>*</sup></span> Contact End Date:</td>
+        <td><input type="date"> <span class="required">(dd-mm-yy)</span></td>
+    </tr>
+
+    <tr>
+        <td>2.3 Contact Ref Number:</td>
+        <td><input type="text"></td>
+        <td>2.4 Sanction Order Number:</td>
+        <td><input type="text"></td>
+    </tr>
+
+    <tr>
+        <td>2.5 Agency Name:</td>
+        <td><input type="text"></td>
+        <td>2.6 PAN</td>
+        <td><input type="text"></td>
+    </tr>
+
+    <tr>
+        <td>2.7 Registration Number Register with Labour Department:</td>
+        <td><input type="text"></td>
+        <td>2.8 Service Tax Number:</td>
+        <td><input type="text"></td>
+    </tr>
+
+    <tr>
+        <td>2.9 LandMark:</td>
+        <td><input type="text"></td>
+        <td>2.10 Street/Road/Lane:</td>
+        <td><input type="text"></td>
+    </tr>
+
+    <tr>
+        <td>2.11 Area/Locality/Sector:</td>
+        <td><input type="text"></td>
+        <td>2.12 <span class="required"><sup>*</sup></span> District:</td>
+        <td>
+            <select>
+                <option>--select--</option>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td>2.13 <span class="required"><sup>*</sup></span> Mandal:</td>
+        <td>
+            <select>
+                <option>--select--</option>
+            </select>
+        </td>
+        <td>2.14 <span class="required"><sup>*</sup></span> Village/Town/city:</td>
+        <td>
+            <select>
+                <option>--select--</option>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td>2.15 PIN Code:</td>
+        <td><input type="text"></td>
+        <td>2.16 Telephone:</td>
+        <td><input type="text"></td>
+    </tr>
+
+    <tr>
+        <td>2.17 <span class="required"><sup>*</sup></span> Mobile:</td>
+        <td><input type="text"></td>
+        <td>2.18 <span class="required">*</span> E-mail:</td>
+        <td><input type="email"></td>
+    </tr>
+
+    <tr>
+        <td>2.19 Bank Name:</td>
+        <td><input type="text" placeholder="Select Bank Name"></td>
+        <td>2.20 District of the Bank Branch:</td>
+        <td>
+            <select>
+                <option>--select--</option>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td>2.21 Bank Branch Name:</td>
+        <td><input type="text" placeholder="Select Bank Branch Name"></td>
+        <td>2.22 Bank A/C Number:</td>
+        <td><input type="text"></td>
+    </tr>
+
+    <tr>
+        <td>2.23 IFS code:</td>
+        <td><input type="text"></td>
+        <td colspan="2"></td>
+    </tr>
+
+    <!-- SAVE BUTTON -->
+    <tr>
+        <td colspan="4" align="center">
+            <input type="submit" value="Save Data">
+        </td>
+    </tr>
+
+</table>
+</form>
+
+</body>
+</html>

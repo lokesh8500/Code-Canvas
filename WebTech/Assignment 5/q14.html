@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            background-color: lightgray;
+        }
+        .main-header{
+            background-color: darkblue;
+            color: white;
+        }
+        .profile, .skills{
+            background-color: white;
+        }
+        .profile p{
+            color:blue;
+        }
+        .profile > p{
+            color: red;
+        }
+        h2+p{
+            background-color: yellow;       
+        }
+        h2~p{
+            background-color: orange;
+        }
+        .important{
+            font-weight: bold;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <div id="portfolio">
+        <header class="main-header">
+            <h1>My Portfolio</h1>
+            <p>Welcome to my personal website.</p>
+        </header>
+        <div class="profile">
+            <h2>About Me</h2>
+            <p>I am a Full Stack Developer.</p>
+            <div>
+                <p>I enjoy learning new technologies.</p>
+            </div>
+            <p class="important">Currently working on projects.</p>
+        </div>
+        <div class="skills">
+            <h2>My Skills</h2>
+            <p>Java</p>
+            <p>JavaScript</p>
+            <p>SQL</p>
+        </div>
+    </div>
+
+</body>
+</html>

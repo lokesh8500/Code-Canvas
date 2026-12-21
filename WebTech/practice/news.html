@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Daily Times - Newspaper</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #e1e0f0;
+      font-family: Arial, sans-serif;
+    }
+    .site-header {
+      text-align: center;
+      background-color: #020347;
+      padding: 20px;
+      color: white;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #000000;
+      padding: 10px;
+      gap: 15px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+    }
+    h2{
+        color:#020347;
+    }
+    h3{
+        color:#643408;
+    }
+    p{
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    section {
+      flex: 1;
+    }
+    .card {
+      border: none;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 9px;
+      background-color: #ffffff;
+      box-shadow: -5px 0px 0px #020347;
+    }
+    aside {
+      background-color: #fffbbe;
+      padding: 15px;
+      width: 250px;
+      height: fit-content;
+      border-radius: 9px;
+      font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    .last {
+      background-color: #020347;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+    a:hover{
+        scale:1.5;
+        color:linear-gradient(to right, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #8f00ff);
+        animation: rainbow 2s linear infinite;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <h1>THE DAILY TIMES</h1>
+    <h2 style="color: white;">Your Trusted Source for News</h2>
+    <p>Wednesday, December 9, 2026</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#national">National</a>
+    <a href="#international">International</a>
+    <a href="#sport">Sport</a>
+    <a href="#technology">Technology</a>
+  </nav>
+
+  <main>
+    <section>
+      <h1>Today's Headlines</h1>
+      <article class="card" id="national">
+        <header>
+          <h2>National News: Digital Education Growing in India</h2>
+          <p><small>Published on <time datetime="2026-12-07">December 7, 2026</time></small></p>
+        </header>
+        <p>Digital education is becoming popular across india . schools and collages are using technology to improve the learning experiance of students. online classes, Digital libraries and educational platforms are helping students leearnn new skills
+        </p>
+        <footer>
+          <p>Category: national</p>
+        </footer>
+      </article>
+      <article class="card" id="international">
+        <header>
+          <h2>International News: Global Climate Summit Reaches Historic Agreement</h2>
+          <p><small>Published on <time datetime="2026-12-07">December 7, 2026</time></small></p>
+        </header>
+        <p>technology experts from different countries are discusting artificial intelligence , cybersecurity and future innovation at an international conference.</p>
+        <footer>
+          <p>Category: international</p>
+        </footer>
+      </article>
+      <article class="card" id="sport">
+        <header>
+          <h2>Sport News: Local Team Wins Championship</h2>
+          <p><small>Published on <time datetime="2026-12-07">December 7, 2026</time></small></p>
+        </header>
+        <p>the indian cricket team is preparing for its upcomming international match. players are training hard to represent their country on the global stage.</p>
+        <footer>
+          <p>Category: sport</p>
+        </footer>
+      </article>
+      <article class="card" id="technology">
+        <header>
+          <h2>Technology News: New AI Model Shows Promise</h2>
+          <p><small>Published on <time datetime="2026-12-07">December 7, 2026</time></small></p>
+        </header>
+        <p>technology experts from different countries are discusting artificial intelligence , cybersecurity and future innovation at an international conference.</p>
+        <footer>
+          <p>Category: Technology</p>
+        </footer>
+      </article>
+    </section>
+
+    <aside>
+      <h3>BREAKING NEWS</h3>
+      <ul>
+        <li>new education policies</li>
+        <li>local sports team wins championship</li>
+        <li>city council approves new budget</li>
+        <li>international climate summit concludes</li>
+      </ul>
+      <hr>
+      <h3>Advertisement</h3>
+      <h4>learn full stack development!</h4>
+      <p>lorem
+    ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+      <hr>
+      <h3>Editor's Notes</h3>
+        <p>Welcome to the latest edition of The Daily Times. We strive to bring you the most accurate and up-to-date news from around the world. Stay informed and engaged with our comprehensive coverage.</p>
+
+    </aside>
+  </main>
+  <footer class="last">
+    <p style="text-align: center;">&copy; 2026 The Daily Times. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create account</title>
+    <style>
+        body{
+            background-color: rgb(188, 192, 204);
+        }
+        .fnm,
+        .snm{
+            width: 100px;
+            height: 20px;
+            border-radius: 5px;
+            margin-bottom: 7px;
+            margin-top: 7px;
+            border: none;
+        }
+        .email,
+        .password{
+            width: 210px;
+            height: 20px;
+            border-radius: 5px;
+            margin-bottom: 7px;
+            border: none;
+        }
+        .button{
+            width: 100px;
+            height: 30px;
+            border-radius: 5px;
+            background: linear-gradient(0deg,green, darkgreen);
+            color: white;
+            border: none;    
+        }
+    </style>
+</head>
+<body>
+    <h1>Create Account</h1>
+    <span>it's free and always will be.</span>
+    <form>
+        <input class="fnm" type="text" placeholder="First name">
+        <input class="snm" type="text" placeholder="Surname">
+        <br>
+        <input class="email" type="email" placeholder="Mobile number or email address">
+        <br>
+        <input class="password" type="password" placeholder="New password">
+        <h3>Birthday</h3>
+        <input class="birthday" type="date"><span>why do i need to provide my <br>date of birth ?
+        </span>
+        <br><br>
+        <input type="radio" name="gender">Female
+        <input type="radio" name="gender">Male
+        <br><br>
+        <span>By clicking Sign Up, you agree to our <a href="#">Terms of Service Data Policy and Cookie Policy.</a>,  You may receive SMS notifications from us and can opt out at any time.</span>
+        <br><br>
+        <button class="button">Sign Up</button>
+    </form>
+</body>
+</html>

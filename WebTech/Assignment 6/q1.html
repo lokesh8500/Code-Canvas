@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            text-align: center;
+        }
+        #mainhead{ 
+            background-color: black;
+            color: white;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            height: 50px;
+            align-content: center;
+        }
+        p{
+            font-family:'Times New Roman', Times, serif;
+            font-style: oblique;
+            margin: 20px;
+        }
+        p::selection{
+            color: white;
+        }
+        p::first-letter{
+            font-size:xx-large;
+        }
+        #head::after{
+            content:"📝";
+        }
+        nav{
+            background-color: black;
+            padding: 20px;
+        }
+        nav > a{
+            text-decoration: none;
+            color: white;
+            margin: 40px;
+        }
+        .card{
+            margin: 20px;
+        }
+        .card input{
+            background-color: white;
+            border: none;
+            box-shadow: 0px 0px 5px 1px rgb(0, 0, 0);
+            border-radius: 20px;
+            margin-top: 10px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="mainhead">Student registration portal</h1>
+    <br>
+    <h3>Introduction</h3>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquid, repellendus vitae et iste, aliquam distinctio tempore enim voluptatum quia, quos consequuntur repellat sit veniam nihil! Quia vitae non neque sit?
+    Error, iusto quod voluptate cupiditate aliquid animi accusantium, porro reiciendis nisi delectus saepe magni, odit praesentium laboriosam. Est, inventore vel natus iusto
+    Aliquid, tempore corporis officiis rerum enim, qui ipsa in debitis eius temporibus harum similique illum sit, mollitia cum cumque? Possimus pariatur, magnam vitae animi rem harum nostrum doloribus vero facere!</p>
+    <nav>
+        <a href="">Home</a>
+        <a href="">Course</a>
+        <a href="">Registration</a>
+        <a href="">Content</a>
+    </nav>
+    <br><br>
+    <h2 id="head">REGISTRATION FORM</h2>
+    <form action="" class="card">
+        <input type="text" placeholder="Enter Name">
+        <br>
+        <input type="email" placeholder="Enter Email">
+        <br>
+        <input type="tel" placeholder="Enter PhoneNo">
+        <br>
+        <input type="submit">
+    </form>
+</body>
+</html>

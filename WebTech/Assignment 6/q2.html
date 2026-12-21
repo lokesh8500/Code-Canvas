@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        h4{
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .card{
+            border:none;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 5px 1px black;
+        }
+        .card>ul li{
+            color: crimson;
+        }
+        ul>li{
+            margin:10px;
+        }
+        h3+p{
+            color: grey;
+        }
+        h4::before{
+            content: "✔ ";
+        }
+        p::first-line{
+            color:red;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>SHOPIFY</h1>
+        <nav>
+            <a href="">Electronics</a>
+            <a href="">Clothings</a>
+            <a href="">Accessories</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Explore Our Products</h2>
+        <h3>introductoin</h3>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eaque atque quod obcaecati corporis quos! Maxime, ex ratione ducimus corrupti aperiam deserunt, iure voluptatum, accusantium quidem maiores pariatur a perferendis fugiat!
+        Aut, ea, voluptatibus placeat quisquam sint eaque, tempore iste ad facilis commodi officia fugit voluptate voluptates. Voluptates harum facere, fugiat illo praesentium, saepe quod accusamus ipsum sint numquam deserunt. Vel.
+        Possimus nesciunt facere temporibus dolore iusto neque ea impedit quas aut commodi dolorem, enim eaque! Dolore eaque, fuga vero quam unde velit officia similique accusantium magnam molestias quis harum porro.</p>
+        <section class="card">
+            <h4 class="e">Electronics</h4>
+            <ul>
+                <li>Fridge</li>
+                <li>Washing Machine</li>
+                <li>Hair Dryer</li>
+            </ul>
+            <button>View Products</button>
+        </section>
+        <section class="card">
+            <h4 class="c">Clothings</h4>
+            <ul>
+                <li>Cargo</li>
+                <li>T-Shirt</li>
+                <li>Shirt</li>
+            </ul>
+            <button>View Products</button>
+        </section>
+        <section class="card">
+            <h4 class="a">Accessories</h4>
+            <ul>
+                <li>Table</li>
+                <li>Screws</li>
+                <li>Drivers</li>
+            </ul>
+            <button>View Products</button>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+.course-list{
+    background-color: lightyellow;
+}
+.course-list > ul > li{
+    color: blue;
+}
+li{
+    color: red;
+}

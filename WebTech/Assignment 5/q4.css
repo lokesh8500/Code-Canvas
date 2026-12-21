@@ -1,0 +1,12 @@
+body{
+    background-color: lightgray;
+}
+.product{
+    background-color: white;
+}
+.product p{
+    color: blue;
+}
+.product h2+p {
+    background-color: orange;
+}
