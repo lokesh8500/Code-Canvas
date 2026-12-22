@@ -1,0 +1,46 @@
+p{
+    border: 1px dotted black;
+}
+.midcard{
+    border: 1px dashed green;
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    text-align: justify;
+    border-radius: 20px;
+}
+.midcard p:first-child{
+    border-radius: 20px;
+    padding: 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: grey;
+    color: white;
+}
+.midcard p:last-child{
+    border-radius: 20px;
+    padding: 5px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: bisque;
+    color: black;
+}
+p:first-of-type{
+     border-radius: 20px;
+    padding: 5px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(41, 107, 96);
+    color: white;
+}
+p:last-of-type{
+    border-radius: 20px;
+    padding: 5px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(97, 243, 219);
+    color: black;
+}
+p:nth-of-type(2){
+    border-radius: 20px;
+    padding: 5px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(2, 153, 128);
+    color: white;
+}

@@ -1,0 +1,30 @@
+a:link{
+    color: yellow;
+    text-decoration-line: none;
+}
+a:active{
+    color: #15863b;
+    text-decoration-line: none;
+}
+a:visited{
+    color: black;
+    text-decoration-line: none;
+}
+#ch:checked{
+    accent-color: green;
+}
+p:first-child{
+    background-color: aqua;
+}
+p:last-child{
+    background-color: blue;
+}
+h1:first-of-type{
+    background-color: brown;
+}
+h2:last-of-type{
+    background-color: cadetblue;
+}
+h3:nth-child(5){
+    background-color: chartreuse;
+}
