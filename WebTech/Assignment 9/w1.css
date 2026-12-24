@@ -1,0 +1,12 @@
+a:visited {
+    color: purple;
+}
+
+a:hover{
+    background-color: #2563eb;
+    color: white;
+}
+
+a:link{
+    color: blueviolet;
+}

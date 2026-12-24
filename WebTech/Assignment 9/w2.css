@@ -1,0 +1,12 @@
+.card-level-1 > p{
+    background-color: lightblue;
+}
+body p{
+    background-color: lightcoral;
+}
+h1 + p{
+    background-color: lightcyan;
+}
+h1~p{
+    background-color: lightgoldenrodyellow;
+}

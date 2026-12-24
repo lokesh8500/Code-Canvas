@@ -1,0 +1,13 @@
+input:focus{
+    border-radius: 10px;
+    border: none;
+    border: 1px solid black;
+    margin: 10px;
+}
+input:checked{
+    accent-color: rgb(2, 201, 2);
+}
+label,input:hover{
+    font-size: larger;
+    margin: 10px;
+}

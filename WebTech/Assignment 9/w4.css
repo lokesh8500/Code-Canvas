@@ -1,0 +1,45 @@
+a:visited {
+    color: purple;
+}
+
+a:hover,
+button:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+a:active,
+button:active {
+    transform: scale(0.96);
+    background-color: #1e40af;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #2563eb;
+    background-color: #eff6ff;
+}
+
+input:disabled,
+button:disabled {
+    background-color: #e5e7eb;
+    color: #9ca3af;
+    cursor: not-allowed;
+}
+
+li:first-child,
+tr:first-child {
+    font-weight: bold;
+    border-top: 2px solid #111827;
+}
+
+li:last-child,
+tr:last-child {
+    border-bottom: 2px solid #111827;
+}
+
+tr:nth-child(even),
+li:nth-child(even) {
+    background-color: #f3f4f6;
+}

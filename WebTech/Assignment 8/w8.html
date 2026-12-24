@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="w8.css">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <h2>HR Portal</h2>
+            <nav>
+                <ul>
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#employees">Employees</a></li>
+                    <li><a href="#attendance">Attendance</a></li>
+                    <li><a href="#payroll">Payroll</a></li>
+                    <li><a href="#settings">Settings</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <main class="content">
+            <section class="employee-details">
+                <h1>Employee Profile</h1>
+                <p>Name: Priya Sharma</p>
+                <p>ID: EMP-2045</p>
+                <p>Department: Engineering</p>
+                <div class="actions">
+                    <button>Edit Profile</button>
+                    <button>Download Report</button>
+                    <button disabled>Terminate</button>
+                </div>
+            </section>
+            <section class="attendance">
+                <h2>Monthly Attendance</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Check In</th>
+                            <th>Check Out</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>01 Dec</td><td>09:00 AM</td><td>06:00 PM</td><td>Present</td></tr>
+                        <tr><td>02 Dec</td><td>09:15 AM</td><td>06:10 PM</td><td>Present</td></tr>
+                        <tr><td>03 Dec</td><td>-</td><td>-</td><td>Leave</td></tr>
+                        <tr><td>04 Dec</td><td>08:55 AM</td><td>05:50 PM</td><td>Present</td></tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

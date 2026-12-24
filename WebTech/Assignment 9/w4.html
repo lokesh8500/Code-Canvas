@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Check-In Form</title>
+    <link rel="stylesheet" href="w4.css">
+</head>
+<body>
+    <h1>Annual Tech Summit Check-In</h1>
+    <form action="#" method="post">
+        <div>
+            <label for="attendee">Full Name:</label>
+            <input type="text" id="attendee" name="attendee" required>
+        </div>
+        <div>
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+        </div>
+        <div>
+            <label>Ticket Tier:</label>
+            <input type="radio" id="standard" name="tier" value="standard">
+            <label for="standard">Standard</label>
+            <input type="radio" id="vip" name="tier" value="vip">
+            <label for="vip">VIP</label>
+            <input type="radio" id="speaker" name="tier" value="speaker" disabled>
+            <label for="speaker">Speaker (Closed)</label>
+        </div>
+        <div>
+            <label>Workshops:</label>
+            <input type="checkbox" id="css" name="workshops" value="css">
+            <label for="css">CSS Architecture</label>
+            <input type="checkbox" id="a11y" name="workshops" value="a11y">
+            <label for="a11y">Web Accessibility</label>
+            <input type="checkbox" id="perf" name="workshops" value="perf">
+            <label for="perf">Performance Tuning</label>
+        </div>
+        <div>
+            <label for="diet">Dietary Notes:</label>
+            <textarea id="diet" name="diet" rows="3"></textarea>
+        </div>
+        <div>
+            <button type="submit">Complete Check-In</button>
+            <button type="reset">Reset Form</button>
+        </div>
+    </form>
+</body>
+</html>

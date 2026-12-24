@@ -1,0 +1,9 @@
+input:focus{
+    margin: 10px;
+}
+input:checked{
+    accent-color: green;
+}
+input:required{
+    color:red;
+}

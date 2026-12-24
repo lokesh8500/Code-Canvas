@@ -1,0 +1,13 @@
+ul:first-child{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: xx-large;
+}
+li:last-child{
+    color: green;
+}
+li:nth-child(2){
+    color: red;
+}
+li:hover{
+    color: blue;
+}

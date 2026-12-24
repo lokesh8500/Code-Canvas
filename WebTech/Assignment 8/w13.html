@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Management Page</title>
+    <link rel="stylesheet" href="w13.css">
+</head>
+<body>
+    <header>
+        <h1>CityCare Hospital</h1>
+    </header>
+    <section class="departments">
+        <h2>Departments</h2>
+        <div class="dept"><h3>Cardiology</h3><p>Heart and vascular care.</p></div>
+        <div class="dept"><h3>Neurology</h3><p>Brain and nervous system care.</p></div>
+        <div class="dept"><h3>Orthopedics</h3><p>Bone and joint specialists.</p></div>
+    </section>
+    <section class="doctors">
+        <h2>Doctor Profiles</h2>
+        <div class="doctor-card"><h3>Dr. A. Verma</h3><p>Cardiologist</p><a href="#book">Book Visit</a></div>
+        <div class="doctor-card"><h3>Dr. N. Desai</h3><p>Neurologist</p><a href="#book">Book Visit</a></div>
+        <div class="doctor-card"><h3>Dr. R. Nair</h3><p>Orthopedic Surgeon</p><a href="#book">Book Visit</a></div>
+    </section>
+    <section id="book" class="appointment">
+        <h2>Book an Appointment</h2>
+        <form>
+            <input type="text" placeholder="Patient Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="date" required>
+            <select>
+                <option>Cardiology</option>
+                <option>Neurology</option>
+                <option>Orthopedics</option>
+            </select>
+            <button type="submit">Confirm Appointment</button>
+        </form>
+    </section>
+    <section class="patients">
+        <h2>Patient Information</h2>
+        <table>
+            <thead>
+                <tr><th>ID</th><th>Name</th><th>Department</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>P-101</td><td>Ramesh</td><td>Cardiology</td><td>Admitted</td></tr>
+                <tr><td>P-102</td><td>Sunita</td><td>Neurology</td><td>Outpatient</td></tr>
+                <tr><td>P-103</td><td>Arvind</td><td>Orthopedics</td><td>Discharged</td></tr>
+                <tr><td>P-104</td><td>Lata</td><td>Cardiology</td><td>Outpatient</td></tr>
+            </tbody>
+        </table>
+    </section>
+</body>
+</html>

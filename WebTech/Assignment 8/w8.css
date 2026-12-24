@@ -1,0 +1,11 @@
+li:hover{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: larger;
+}
+.actions:first{
+    color: blueviolet;
+}
+a:link{
+    text-decoration: none;
+    color: brown;
+}

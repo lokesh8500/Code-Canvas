@@ -1,0 +1,21 @@
+.main-menu{
+    display: flex;
+    gap: 20px;
+}
+.submenu > li > a{
+    text-decoration-line: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: blueviolet;
+}
+a:link{
+    color: rgb(7, 59, 59);
+}
+a:active{
+    color:black;
+}
+a:hover{
+    color:white;
+}
+a:visited{
+    color:black;
+}

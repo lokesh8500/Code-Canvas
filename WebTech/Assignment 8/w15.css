@@ -1,0 +1,42 @@
+header{
+    display: flex;
+    flex: 2;
+}
+
+[id]{
+    border: 1px solid rgb(0, 0, 0);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    background-color: lightgreen;
+}
+nav{
+    border: 1px solid rgb(0, 0, 0);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    background-color: lightcoral;
+}
+a{
+    text-decoration: none;
+    color: black;
+
+}
+.card{
+    border: 1px solid rgb(0, 0, 0);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    background-color: lightblue;
+}
+h1{
+    border: 1px solid rgb(0, 0, 0);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    width: 1000px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lightcyan;
+}

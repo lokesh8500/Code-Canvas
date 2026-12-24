@@ -1,0 +1,26 @@
+.outer-container > .inner-container{
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 10px;
+}
+.inner-container p{
+    color: gray;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+h2 + h3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+p~button{
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: lightgreen;
+    border: none;
+}
+button:active{
+    background-color: red;
+    color: white;
+}

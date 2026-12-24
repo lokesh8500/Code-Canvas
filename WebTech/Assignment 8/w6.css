@@ -1,0 +1,17 @@
+article h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+ul >li> a{
+    text-decoration: none;
+    color: gray;
+}
+article h2+p{
+    color: gray;
+}
+p~a{
+    text-decoration: none;
+    color: red;
+}

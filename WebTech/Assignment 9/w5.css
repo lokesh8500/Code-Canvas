@@ -1,0 +1,32 @@
+.deal-card:nth-child(odd){
+    border: 1px solid black;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    background-color: lightblue;
+}
+.deal-card:nth-child(even){
+    border: 1px solid black;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    background-color: lightgoldenrodyellow;
+}
+.deal-card:first-child{
+    border: 1px solid black;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    background-color: lightpink;
+}
+.deal-card:last-child{
+    border: 1px solid black;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    background-color: lightpink;
+}
+button:hover{
+    scale:107%;
+    background-color: lightgreen;
+}

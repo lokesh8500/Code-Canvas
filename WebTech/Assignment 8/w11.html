@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Application Portal</title>
+    <link rel="stylesheet" href="w11.css">
+</head>
+<body>
+    <h1>Job Application Form</h1>
+    <form action="#" method="post">
+        <fieldset>
+            <h2>Personal Details</h2>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" required><br>
+        </fieldset>
+        <fieldset>
+            <h2>Educational Qualifications</h2>
+            <label for="degree">Highest Degree:</label>
+            <input type="text" id="degree" name="degree" required><br>
+            <label for="university">University:</label>
+            <input type="text" id="university" name="university"><br>
+            <label for="grad-year">Graduation Year:</label>
+            <input type="number" id="grad-year" name="grad-year"><br>
+        </fieldset>
+        <fieldset>
+            <h2>Technical Skills</h2>
+            <input type="checkbox" id="html" name="skills" value="HTML">
+            <label for="html">HTML</label><br>
+            <input type="checkbox" id="css" name="skills" value="CSS">
+            <label for="css">CSS</label><br>
+            <input type="checkbox" id="js" name="skills" value="JavaScript">
+            <label for="js">JavaScript</label><br>
+            <input type="checkbox" id="sql" name="skills" value="SQL">
+            <label for="sql">SQL</label><br>
+        </fieldset>
+        <fieldset>
+            <h2>Experience</h2>
+            <label for="exp">Years of Experience:</label>
+            <input type="number" id="exp" name="exp" min="0"><br>
+            <label for="prev-company">Previous Company:</label>
+            <input type="text" id="prev-company" name="prev-company"><br>
+            <label for="notice">Notice Period (Locked):</label>
+            <input type="text" id="notice" value="Immediate" disabled><br>
+        </fieldset>
+        <fieldset>
+            <h2>Declaration</h2>
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">I declare that all information provided is accurate.</label><br>
+        </fieldset>
+        <button type="submit">Submit Application</button>
+        <button type="reset">Clear Form</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,18 @@
+tr:nth-child(even){
+    background-color: lightpink;
+}
+tr:nth-child(odd){
+    background-color: lightsalmon;
+}
+tbody tr:nth-child(1){
+    background-color: lightgreen;
+}
+tr:nth-child(2){
+    background-color: lightgreen;
+}
+tr:nth-child(3){
+    background-color: lightgreen;
+}
+tbody tr:last-of-type{
+    background-color: lightcoral;
+}

@@ -1,0 +1,18 @@
+.category:first-child{
+    background-color: aquamarine;
+}
+.category:last-child{
+    background-color:blueviolet;
+}
+.menu-item{
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 10px;
+}
+button:hover{
+    scale: 120%;
+}
+.menu-item:hover{
+    border: 1.5px dashed red;
+}
